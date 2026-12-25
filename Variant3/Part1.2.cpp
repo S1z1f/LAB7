@@ -52,8 +52,8 @@ void sortAndPrint(string threadName, vector<double>& arr, int startIdx, int endI
 
 int main()
 {
-    SetConsoleOutputCP(CP_UTF8); // Устанавливаем кодировку вывода консоли Windows в UTF-8
-    SetConsoleCP(CP_UTF8);       // Устанавливаем кодировку ввода консоли Windows в UTF-8
+    SetConsoleOutputCP(CP_UTF8); 
+    SetConsoleCP(CP_UTF8);       
 
     // Инициализируем генератор случайных чисел текущим системным временем
     srand(static_cast<unsigned int>(time(0)));
