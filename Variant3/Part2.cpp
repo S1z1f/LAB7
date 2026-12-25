@@ -93,8 +93,8 @@ void waitForChildNotification()
 
 int main()
 {
-    SetConsoleOutputCP(CP_UTF8);            // Устанавливаем кодировку вывода консоли Windows в UTF-8
-    SetConsoleCP(CP_UTF8);                  // Устанавливаем кодировку ввода консоли Windows в UTF-8
+    SetConsoleOutputCP(CP_UTF8);            
+    SetConsoleCP(CP_UTF8);                  
     srand(static_cast<unsigned int>(time(0))); // Инициализируем генератор случайных чисел текущим временем
 
     const int N = 20;                       // Размер массива (20 элементов)
